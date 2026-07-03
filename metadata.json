@@ -1,0 +1,8 @@
+{
+  "name": "ClassQuest Coin",
+  "description": "ระบบแดชบอร์ดบริหารวิชาการและการจัดการเหรียญสะสมรางวัลสำหรับอาจารย์และนักศึกษาในระดับมหาวิทยาลัย (Academic & Gamification Management Dashboard)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
